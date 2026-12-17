@@ -1,37 +1,21 @@
-# Walk With One
+# Walk With Me
 
-Walk With One is a modern web application built using React and Vite, with a focus on accessibility, intelligent assistance, and a user-friendly digital experience.
+Walk With Me is a web application focused on intelligent assistance, accessibility, and an inclusive user experience, built using modern web technologies.
 
 ## Project Overview
 
-The project explores how modern web technologies and AI-based capabilities can be integrated into an accessible and interactive application.
+Walk With Me explores the integration of artificial intelligence and web technologies to create an interactive and accessible digital experience.
 
-## Technologies Used
+## Tech Stack
 
 - React.js
 - Vite
 - JavaScript
-- HTML5
-- CSS3
+- HTML5 & CSS3
 - AI Model Integration
-- Progressive Web App (PWA) technologies
+- Progressive Web App (PWA)
 - ESLint
 - Git & GitHub
-
-## Project Structure
-
-```text
-walkwith/
-├── public/
-├── src/
-├── scripts/
-├── tests/
-├── index.html
-├── package.json
-├── vite.config.js
-├── eslint.config.js
-└── README.md
-```
 
 ## Installation and Setup
 
@@ -53,13 +37,11 @@ Install dependencies:
 npm install
 ```
 
-Start the development server:
+Run the application:
 
 ```bash
 npm run dev
 ```
-
-Open the local URL displayed in your terminal.
 
 ## Production Build
 
@@ -67,19 +49,33 @@ Open the local URL displayed in your terminal.
 npm run build
 ```
 
+## Project Structure
+
+```text
+walkwith/
+├── public/
+├── src/
+├── scripts/
+├── tests/
+├── index.html
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
 ## Project Objectives
 
-- Explore AI-powered web applications.
-- Promote accessible and inclusive digital experiences.
-- Implement modern frontend development practices.
-- Develop a maintainable and scalable application structure.
+- Explore AI-powered assistance.
+- Promote digital accessibility and inclusivity.
+- Provide an intuitive user experience.
+- Implement modern web development practices.
 
-## Future Improvements
+## Future Enhancements
 
-- Enhanced accessibility features.
 - Improved AI performance.
-- Further UI/UX improvements.
-- Cross-device compatibility testing.
+- Enhanced accessibility.
+- UI/UX improvements.
+- Cross-device compatibility.
 - Production deployment.
 
 ## Developer
@@ -92,4 +88,4 @@ Computer Science Student | AI & Software Development Enthusiast
 
 ## License
 
-Please refer to the LICENSE file included in this repository.
+See the LICENSE file for details.
